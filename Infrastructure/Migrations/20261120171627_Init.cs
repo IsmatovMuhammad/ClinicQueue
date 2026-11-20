@@ -18,8 +18,8 @@ namespace Infrastructure.Migrations
                 {
                     Id = table.Column<int>(type: "integer", nullable: false)
                         .Annotation("Npgsql:ValueGenerationStrategy", NpgsqlValueGenerationStrategy.IdentityByDefaultColumn),
-                    FullName = table.Column<string>(type: "text", nullable: false),
-                    Specialty = table.Column<string>(type: "text", nullable: false),
+                    FullName = table.Column<string>(type: "character varying(100)", maxLength: 100, nullable: false),
+                    Specialty = table.Column<string>(type: "character varying(100)", maxLength: 100, nullable: false),
                     Isactive = table.Column<bool>(type: "boolean", nullable: false),
                     Hiredat = table.Column<DateOnly>(type: "date", nullable: false)
                 },
@@ -35,7 +35,7 @@ namespace Infrastructure.Migrations
                     Id = table.Column<int>(type: "integer", nullable: false)
                         .Annotation("Npgsql:ValueGenerationStrategy", NpgsqlValueGenerationStrategy.IdentityByDefaultColumn),
                     FullName = table.Column<string>(type: "text", nullable: false),
-                    Phone = table.Column<string>(type: "text", nullable: false),
+                    Phone = table.Column<string>(type: "character varying(20)", maxLength: 20, nullable: false),
                     Birthdate = table.Column<DateOnly>(type: "date", nullable: false),
                     Isactive = table.Column<bool>(type: "boolean", nullable: false),
                     Createdat = table.Column<DateTime>(type: "timestamp with time zone", nullable: false)
