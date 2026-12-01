@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\WebAPI\\WebAPI.csproj": {}
+    "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\WebAPI\\WebAPI.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Application\\Application.csproj": {
+    "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Application\\Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Application\\Application.csproj",
+        "projectUniqueName": "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Application\\Application.csproj",
         "projectName": "Application",
-        "projectPath": "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Application\\Application.csproj",
+        "projectPath": "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Application\\Application.csproj",
         "packagesPath": "C:\\Users\\Мухаммад\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Application\\obj\\",
+        "outputPath": "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Application\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Мухаммад\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -29,11 +29,11 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Domain\\Domain.csproj": {
-                "projectPath": "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Domain\\Domain.csproj"
+              "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Domain\\Domain.csproj": {
+                "projectPath": "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Domain\\Domain.csproj"
               },
-              "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Infrastructure\\Infrastructure.csproj": {
-                "projectPath": "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Infrastructure\\Infrastructure.csproj"
+              "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Infrastructure\\Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Infrastructure\\Infrastructure.csproj"
               }
             }
           }
@@ -348,14 +348,14 @@
         }
       }
     },
-    "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Domain\\Domain.csproj": {
+    "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Domain\\Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Domain\\Domain.csproj",
+        "projectUniqueName": "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Domain\\Domain.csproj",
         "projectName": "Domain",
-        "projectPath": "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Domain\\Domain.csproj",
+        "projectPath": "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Domain\\Domain.csproj",
         "packagesPath": "C:\\Users\\Мухаммад\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Domain\\obj\\",
+        "outputPath": "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Domain\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Мухаммад\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -685,14 +685,14 @@
         }
       }
     },
-    "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Infrastructure\\Infrastructure.csproj": {
+    "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Infrastructure\\Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Infrastructure\\Infrastructure.csproj",
+        "projectUniqueName": "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Infrastructure\\Infrastructure.csproj",
         "projectName": "Infrastructure",
-        "projectPath": "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Infrastructure\\Infrastructure.csproj",
+        "projectPath": "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Infrastructure\\Infrastructure.csproj",
         "packagesPath": "C:\\Users\\Мухаммад\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Infrastructure\\obj\\",
+        "outputPath": "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Мухаммад\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -710,8 +710,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Domain\\Domain.csproj": {
-                "projectPath": "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Domain\\Domain.csproj"
+              "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Domain\\Domain.csproj": {
+                "projectPath": "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Domain\\Domain.csproj"
               }
             }
           }
@@ -754,6 +754,10 @@
             "Npgsql.EntityFrameworkCore.PostgreSQL": {
               "target": "Package",
               "version": "[10.0.0, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[8.23.0, )"
             }
           },
           "imports": [
@@ -1050,14 +1054,14 @@
         }
       }
     },
-    "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\WebAPI\\WebAPI.csproj": {
+    "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\WebAPI\\WebAPI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\WebAPI\\WebAPI.csproj",
+        "projectUniqueName": "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\WebAPI\\WebAPI.csproj",
         "projectName": "WebAPI",
-        "projectPath": "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\WebAPI\\WebAPI.csproj",
+        "projectPath": "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\WebAPI\\WebAPI.csproj",
         "packagesPath": "C:\\Users\\Мухаммад\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\WebAPI\\obj\\",
+        "outputPath": "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\WebAPI\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Мухаммад\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -1075,14 +1079,14 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Application\\Application.csproj": {
-                "projectPath": "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Application\\Application.csproj"
+              "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Application\\Application.csproj": {
+                "projectPath": "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Application\\Application.csproj"
               },
-              "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Domain\\Domain.csproj": {
-                "projectPath": "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Domain\\Domain.csproj"
+              "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Domain\\Domain.csproj": {
+                "projectPath": "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Domain\\Domain.csproj"
               },
-              "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Infrastructure\\Infrastructure.csproj": {
-                "projectPath": "C:\\Users\\Мухаммад\\Desktop\\ClinicQueue\\Infrastructure\\Infrastructure.csproj"
+              "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Infrastructure\\Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\Мухаммад\\Desktop\\Clin queue\\Infrastructure\\Infrastructure.csproj"
               }
             }
           }
